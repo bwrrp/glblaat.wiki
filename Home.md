@@ -8,6 +8,6 @@ GLBlaat is a set of cross-platform C++ wrappers aimed at simplifying development
 
 GLBlaat works on both Windows and Linux, and may also work on OS X.
 
-Read GettingStarted for instructions on how to build the library, or get a QuickOverview on how to use it.
+Read [[Getting started]] for instructions on how to build the library, or get a QuickOverview on how to use it.
 
 If you find any bugs, please create an issue containing the details of what you were trying to do and what went wrong. I'll try to fix it as soon as I can. Also feel free to add your suggestions or ideas for improving the library!
